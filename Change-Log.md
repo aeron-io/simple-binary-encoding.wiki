@@ -1,5 +1,60 @@
-### vNext
+### 1.30.0 (6 Dec 2023)
 * [Java, C++, C#] Add support to [check the safe usage of flyweights (w.r.t. field access order)](./Safe-Flyweight-Usage). [PR #948](https://github.com/real-logic/simple-binary-encoding/pull/948).
+* [C#] Fix invalid code generated when using some length types for var data (https://github.com/real-logic/simple-binary-encoding/issues/955)
+* [Java] Support valueRef with camelCase enum type identifiers (https://github.com/real-logic/simple-binary-encoding/pull/963)
+* [Rust] update how "use declarations" are generated, now deriving Defaults for enums (https://github.com/real-logic/simple-binary-encoding/pull/952)
+* [C++] Rely on NAN from limits rather than pulling in cmath (https://github.com/real-logic/simple-binary-encoding/issues/956)
+* [Java] Fix javadoc link for JDK 21 GA
+* [Java] Expose actingVersion (https://github.com/real-logic/simple-binary-encoding/pull/953)
+* Upgrade Agrona to 1.20.0
+* Upgrade to ASM 9.6
+* Upgrade to JMH 1.27
+* Upgrade to JUnit 5.10.1
+* Upgrade Versions to 0.50.0
+
+### 1.29.0 (21 Jul 2023)
+* [Rust] Add derive Copy Clone traits for decoders (PR #940).
+* [Rust] Fix clippy lint (PR #941).
+* [Rust] Fix array syntax error (PR #946). 
+* [Rust] Improve rust performance (PR #944).
+* JsonPrinter remove trailing garbage after non-printable char (PR #950).
+* Upgrade to Agrona 1.19.0.
+* Upgrade to versions 0.47.0.
+
+### 1.28.3 (8 Jun 2023)
+* CppGenerator: operator<< take messages as const-ref (PR #939)
+* JDK 21-ea warning fixes.
+* Upgrade to Agrona 1.18.2.
+* Upgrade to JUnit 5.9.3.
+* Upgrade to ASM 9.5 for JDK 21-ea support.
+* Upgrade to Shadow 8.1.1.
+* Upgrade to Gradle 8.1.1.
+
+### 1.28.2 (17 Apr 2023)
+* Upgrade to Agrona 1.18.1.
+
+### 1.28.1 (29 Mar 2023)
+* Fix SBE_SEMANTIC_VERSION field generation for C++.
+
+### 1.28.0 (29 Mar 2023)
+* Added semantic version as a static public member. PR #931.
+* [Rust] Nested composite name should not be based on field name. PR #922.
+* [C/C++] Prevent clashing defines in C/C++ codecs when multiple generated schemas are used. Issue #884.
+* [C#] Compare `PrimitiveValue` with doubles in the same way as Java by the raw bits, so NaN and Infinity are correctly handled.
+* Add CodeQL workflow.
+* [C#] Add `ToString` for `PrimitiveType`
+* [C++] Pass by reference rather than value when streaming to a string.
+* [C++] Address duplicate guard issues.
+* [Java] More efficient attribute parsing in XML with a more precise error message.
+* [Java] Validate IR file for decoding is not greater than Integer.MAX_VALUE.
+* [C/C++] Move check for existing `SBE_BOUNDS_CHECK_EXPECT` define to outer condition to capture all platforms.
+* [Java] Print warnings for undersize header fields.
+* Upgrade to Agrona 1.18.0.
+* Upgrade to Mockito 4.11.0.
+* Upgrade to Junit 5.9.2.
+* Upgrade to JMH 1.36.
+* Upgrade to versions plugin 0.45.0.
+* Upgrade to Gradle 7.6.
 
 ### 1.27.0 (11 Oct 2022)
 * [Java] Add preview support for package override on types from SBE 2.0. [PR #904](https://github.com/real-logic/simple-binary-encoding/pull/904), [PR #915](https://github.com/real-logic/simple-binary-encoding/pull/915).
