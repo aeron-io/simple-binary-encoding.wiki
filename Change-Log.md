@@ -1,3 +1,23 @@
+### 1.31.0 (3 Apr 2024)
+* [Java] Remove unused initialOffset member from generated codecs.
+* [Java] Check for being in a composite when generating array access methods based on version.
+* [Java] Captured types in IR should be for the minimum version used in a schema. (https://github.com/real-logic/simple-binary-encoding/pull/967).
+* [C++] Provide access to acting block length of repeating group via the sbeActingBlockLength() method. Issue #968.
+* [C++] message header members constexpr (https://github.com/real-logic/simple-binary-encoding/pull/971).
+* [C++] Code tidy up and address Issue #970.
+* [Java] Cope with optional sets not being present when pretty printing decoders for debugging. (https://github.com/real-logic/simple-binary-encoding/pull/977).
+* [C++] small test fix (https://github.com/real-logic/simple-binary-encoding/pull/980).
+* [Rust] Updated RustGenerator.generatePrimitiveOptionalDecoder() (https://github.com/real-logic/simple-binary-encoding/pull/981).
+* [Rust] Take slices by reference (https://github.com/real-logic/simple-binary-encoding/pull/979).
+* [Rust] updated code generator to prevent rust warning for "ambiguous glob re-exports" (https://github.com/real-logic/simple-binary-encoding/pull/982).
+* [Go] Handle mixed case enums and BitSets. Fixes #983.
+* [Java] Use `BYTE_ORDER` constant instead of accessing `java.nio.ByteOrder` directly.
+* Upgrade .NET SDK to 8.0.201 (#978).
+* [Java] Upgrade to Agrona 1.21.1.
+* [Java] Upgrade to ASM 9.7.
+* [Java] Upgrade to JUnit 5.10.2.
+* [Java] Upgrade to Versions 0.51.0.
+
 ### 1.30.0 (6 Dec 2023)
 * [Java, C++, C#] Add support to [check the safe usage of flyweights (w.r.t. field access order)](./Safe-Flyweight-Usage). [PR #948](https://github.com/real-logic/simple-binary-encoding/pull/948).
 * [C#] Fix invalid code generated when using some length types for var data (https://github.com/real-logic/simple-binary-encoding/issues/955)
