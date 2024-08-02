@@ -14,8 +14,10 @@ SBE can generate runtime checks that ensure the correct usage of flyweight encod
 
 To generate these runtime checks, pass `-Dsbe.generate.precedence.checks=true` when running the SBE tool.
 
-By default, the generated checks are disabled, using conditional compilation, as they have a significant performance overhead.
+By default, the generated checks are disabled (except in Java), using conditional compilation, as they have a significant performance overhead.
 We expect that teams will enable these runtime checks in non-production environments and in their tests.
+In Java, the `agrona.disable.bounds.checks` system property often indicates whether the environment is performance sensitive.
+By default, when bounds checks are enabled, so are precedence checks.
 
 To enable the runtime checks:
 
