@@ -1,3 +1,20 @@
+### 1.32.2 (2024-08-23)
+* [Rust] Generate imports in alphabetical order. #997
+* [Rust] Make Rust crate version configurable. #996
+* [C] fix compilation error in C string view functions. #1010
+* [Java] Upgrade to JUnit 5.11.0.
+
+### 1.32.1 (2024-08-05)
+* [Java] Upgrade to Agrona 1.22.0.
+* [Java] Upgrade to Hamcrest 3.0.
+
+### 1.32.0 (2024-08-02)
+* [C#,C++,Java] Generate DTOs for non-perf-sensitive usecases. #957 
+* [C++, C#] Only generate range validation code when specifying a range smaller than the associate type. 
+* [C#] Fix ToString() to avoid state changes on message. #992 
+* [C] Add a #define for each template id. #1006 
+* [Java, C#, C++] Check enum value for language specific keywords and apply `sbe.keyword.append.token` when appropriate. #1009 #1008 
+
 ### 1.31.0 (3 Apr 2024)
 * [Java] Remove unused initialOffset member from generated codecs.
 * [Java] Check for being in a composite when generating array access methods based on version.
