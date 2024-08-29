@@ -1,3 +1,13 @@
+# 1.33.0 (2024-08-24)
+## Breaking changes
+* **JDK 17 is required for compiling and running!**
+
+## Changelog
+* [CI] Execute tests using `ubuntu-24.04` and `macos-latest`.
+* [Java] Upgrade to Agrona 1.23.0.
+* [Java] Upgrade to Gradle 8.10.
+* [Java] Upgrade to Shadow 8.3.0.
+* [Java] Upgrade to Mockito 5.12.0.
 # 1.32.2 (2024-08-23)
 * [Rust] Generate imports in alphabetical order. #997
 * [Rust] Make Rust crate version configurable. #996
