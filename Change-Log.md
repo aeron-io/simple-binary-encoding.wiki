@@ -5,7 +5,7 @@
   _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes._
 
 ### Changelog
-* [C++] Std span (#1038)
+* [C++] Integrate std::span support for flyweight API (#1038, #1027)
 * [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled (#1036)
 * [C++] Fix field precedence check issue #1031. (#1033)
 * [C++] use constexpr to define precedence checks lookup tables
