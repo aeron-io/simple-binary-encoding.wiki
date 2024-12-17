@@ -1,8 +1,24 @@
+# 1.33.2 (2024-11-08)
+* [Rust] Help decoding multiple messages using rust by resolving #987
+* [Go] SBE implementation in Go using flyweights
+* [Java] DTOs respect the optional package field in the schema definition
+* [Java] Fix bug in DTO `decodeFrom` signature.
+
+# 1.33.1 (2024-09-23)
+* [Java] Fix #1012 DTO char array setter visibility.
+* [Rust] Indicate the anonymous lifetime in set's Display impl. (#1014)
+* [Java] Style consistency and add JavadocVariable Checkstyle test.
+* [Java] Use version catalogs.
+* [Java] Upgrade to JUnit 5.13.0.
+* [Java] Upgrade to Gradle 8.10.1.
+* [Java] Upgrade to Shadow 8.3.2.
+* [Java] Upgrade to Checkstyle 10.18.1.
+
 # 1.33.0 (2024-08-24)
-## Breaking changes
+### Breaking changes
 * **JDK 17 is required for compiling and running!**
 
-## Changelog
+### Changelog
 * [CI] Execute tests using `ubuntu-24.04` and `macos-latest`.
 * [Java] Upgrade to Agrona 1.23.0.
 * [Java] Upgrade to Gradle 8.10.
