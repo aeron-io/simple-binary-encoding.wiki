@@ -1,20 +1,20 @@
 # 1.34.0 (2024-12-17)
 ### Breaking changes
 * [Java] Upgrade to Agrona 2.0.0.
-   
+
   _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes._
 
 ### Changelog
-* [C++] Integrate std::span support for flyweight API (#1038, #1027)
-* [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled (#1036)
-* [C++] Fix field precedence check issue #1031. (#1033)
+* [C++] Integrate std::span support for flyweight API ([#1038](https://github.com/real-logic/simple-binary-encoding/pull/1038), [#1027](https://github.com/real-logic/simple-binary-encoding/pull/1027))
+* [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled ([#1036](https://github.com/real-logic/simple-binary-encoding/pull/1036))
+* [C++] Fix field precedence check issue #1031. ([#1033](https://github.com/real-logic/simple-binary-encoding/pull/1033))
 * [C++] use constexpr to define precedence checks lookup tables
 * [C++] respect the package override option for C++ codecs and DTOs
 * [C#] respect the package override option for C# codecs and DTOs
-* [Rust] Updated code generator to resolve Issue #1028 (#1037)
-* [Rust] codegen of primitive enums now implement 'From' instead of 'Into'  (#1029)
-* [Rust] generate message schema level info in lib.rs (#1019)
-* [Rust] Enhance enum supporting fromstr and display and into (#1020)
+* [Rust] Updated code generator to resolve Issue #1028 ([#1037](https://github.com/real-logic/simple-binary-encoding/pull/1037))
+* [Rust] codegen of primitive enums now implement 'From' instead of 'Into'  ([#1029](https://github.com/real-logic/simple-binary-encoding/pull/1029))
+* [Rust] generate message schema level info in lib.rs ([#1019](https://github.com/real-logic/simple-binary-encoding/pull/1019))
+* [Rust] Enhance enum supporting fromstr and display and into ([#1020](https://github.com/real-logic/simple-binary-encoding/pull/1020))
 * [Go] Fix warning about used args in GolangFlyweightGenerator.
 * [Java] Update Checkstyle rules and apply them.
 * [Java] Prevent collision when field name is 'value'.
@@ -32,7 +32,7 @@
 
 # 1.33.1 (2024-09-23)
 * [Java] Fix #1012 DTO char array setter visibility.
-* [Rust] Indicate the anonymous lifetime in set's Display impl. (#1014)
+* [Rust] Indicate the anonymous lifetime in set's Display impl. ([#1014](https://github.com/real-logic/simple-binary-encoding/pull/1014))
 * [Java] Style consistency and add JavadocVariable Checkstyle test.
 * [Java] Use version catalogs.
 * [Java] Upgrade to JUnit 5.13.0.
@@ -61,11 +61,11 @@
 * [Java] Upgrade to Hamcrest 3.0.
 
 # 1.32.0 (2024-08-02)
-* [C#,C++,Java] Generate DTOs for non-perf-sensitive usecases. #957 
-* [C++, C#] Only generate range validation code when specifying a range smaller than the associate type. 
-* [C#] Fix ToString() to avoid state changes on message. #992 
-* [C] Add a #define for each template id. #1006 
-* [Java, C#, C++] Check enum value for language specific keywords and apply `sbe.keyword.append.token` when appropriate. #1009 #1008 
+* [C#,C++,Java] Generate DTOs for non-perf-sensitive usecases. #957
+* [C++, C#] Only generate range validation code when specifying a range smaller than the associate type.
+* [C#] Fix ToString() to avoid state changes on message. #992
+* [C] Add a #define for each template id. #1006
+* [Java, C#, C++] Check enum value for language specific keywords and apply `sbe.keyword.append.token` when appropriate. #1009 #1008
 
 # 1.31.0 (3 Apr 2024)
 * [Java] Remove unused initialOffset member from generated codecs.
@@ -81,7 +81,7 @@
 * [Rust] updated code generator to prevent rust warning for "ambiguous glob re-exports" (https://github.com/real-logic/simple-binary-encoding/pull/982).
 * [Go] Handle mixed case enums and BitSets. Fixes #983.
 * [Java] Use `BYTE_ORDER` constant instead of accessing `java.nio.ByteOrder` directly.
-* Upgrade .NET SDK to 8.0.201 (#978).
+* Upgrade .NET SDK to 8.0.201 ([#978](https://github.com/real-logic/simple-binary-encoding/pull/978)).
 * [Java] Upgrade to Agrona 1.21.1.
 * [Java] Upgrade to ASM 9.7.
 * [Java] Upgrade to JUnit 5.10.2.
@@ -104,7 +104,7 @@
 # 1.29.0 (21 Jul 2023)
 * [Rust] Add derive Copy Clone traits for decoders (PR #940).
 * [Rust] Fix clippy lint (PR #941).
-* [Rust] Fix array syntax error (PR #946). 
+* [Rust] Fix array syntax error (PR #946).
 * [Rust] Improve rust performance (PR #944).
 * JsonPrinter remove trailing garbage after non-printable char (PR #950).
 * Upgrade to Agrona 1.19.0.
@@ -235,7 +235,7 @@
 * Upgrade to Agrona 1.11.0.
 
 # 1.22.0 (16 Apr 2021)
-* [C#] Convert benchmarks to use DotNetBenchmark. [PR #841](https://github.com/real-logic/agrona/pull/841). 
+* [C#] Convert benchmarks to use DotNetBenchmark. [PR #841](https://github.com/real-logic/agrona/pull/841).
 * [C#] Help compiler to inline `DirectBuffer.CheckLimit` for better performance. [PR #840](https://github.com/real-logic/simple-binary-encoding/pull/840).
 * Add Java 17-ea to the build matrix.
 * Test with CME FixBinary version 9.
@@ -255,7 +255,7 @@
 * [Java] Generate metadata methods to groups for min and max count values. [PR #834](https://github.com/real-logic/simple-binary-encoding/pull/834).
 * [Java] Declare generated classes as final to allow for better optimisation and increased performance.
 * [C++] Null terminate constant char arrays to avoid warnings. [Issue #832](https://github.com/real-logic/simple-binary-encoding/issues/832).
-* [C++] Add support for decoding unknown enum values from later versions by enabling `sbe.decode.unknown.enum.values` and provide access to raw values. 
+* [C++] Add support for decoding unknown enum values from later versions by enabling `sbe.decode.unknown.enum.values` and provide access to raw values.
 * Clean up warnings in bash scripts.
 * Upgrade to Checkstyle 8.39.
 * Upgrade to Mockito 3.7.0.
@@ -309,7 +309,7 @@
 * Improve validation and error messages when parsing invalid SBE schemas.
 * Generate SBE header constants in C++ codecs so they can be used more easily in switch statements.
 * Generate C++ style casts rather than C style casts in C++ codecs.
-* Generate enum literals beyond `int` range correctly for C and C++. 
+* Generate enum literals beyond `int` range correctly for C and C++.
 * Enum get methods for C++ codecs should not be `noexcept`. [PR #806](https://github.com/real-logic/simple-binary-encoding/pull/806).
 * Improve javadoc.
 * Update Gradle build script so IDEA can more easily get the dependencies correct for generated code.
@@ -326,7 +326,7 @@
 * Fix case of generated variables in C++ `computeLength` method which could cause compilation errors. [Issue #796](https://github.com/real-logic/simple-binary-encoding/issues/796).
 * Enable Java 14 build in CI.
 * Improve Javadoc.
-* Remove use of `constexpr` from `computeLength` generated methods in C++ codecs to address compilation errors. 
+* Remove use of `constexpr` from `computeLength` generated methods in C++ codecs to address compilation errors.
 * Validate usage of group and var data types within composite elements when XSDs are not used.
 * Improve C# samples.
 * Improve C++ samples.
@@ -561,7 +561,7 @@
 * Add support for getting and setting a `string_view` on char array fields when C++17. [PR #631](https://github.com/real-logic/simple-binary-encoding/pull/631).
 * Simplify C++ generator and modernise for C++11. [PR #630](https://github.com/real-logic/simple-binary-encoding/pull/630).
 * Allow other types than `UINT16` for message header fields but issue a warning. [PR #629](https://github.com/real-logic/simple-binary-encoding/pull/629).
-* Change Golang codecs to no longer assume ordering of fields in group header. [PR #627](https://github.com/real-logic/simple-binary-encoding/pull/627). 
+* Change Golang codecs to no longer assume ordering of fields in group header. [PR #627](https://github.com/real-logic/simple-binary-encoding/pull/627).
 * Upgrade to Google Test 1.8.0.
 * Upgrade to Checkstyle 8.17.
 * Upgrade to Agrona 0.9.31.
@@ -794,7 +794,7 @@
 * Remove `sinceVersion=1` from `deprecated` attribute in IR as the base IR has no message header.
 * Support generation of var-data methods for raw data which do not have a `characterEncoding`.
 * Default to `US-ASCII` rather than `UTF-8` for `char` type as per specification.
-* Generate `wrapAndApplyHeader()` method to Java encoders for convenience. 
+* Generate `wrapAndApplyHeader()` method to Java encoders for convenience.
 * Upgrade to Agrona 0.9.6.
 * Upgrade to Checkstyle 7.7.
 
