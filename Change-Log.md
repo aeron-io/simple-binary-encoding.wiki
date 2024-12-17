@@ -5,16 +5,16 @@
   _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes._
 
 ### Changelog
-* [C++] Integrate std::span support for flyweight API ([#1038](https://github.com/real-logic/simple-binary-encoding/pull/1038), [#1027](https://github.com/real-logic/simple-binary-encoding/pull/1027))
-* [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled ([#1036](https://github.com/real-logic/simple-binary-encoding/pull/1036))
-* [C++] Fix field precedence check issue #1031. ([#1033](https://github.com/real-logic/simple-binary-encoding/pull/1033))
-* [C++] use constexpr to define precedence checks lookup tables
-* [C++] respect the package override option for C++ codecs and DTOs
-* [C#] respect the package override option for C# codecs and DTOs
-* [Rust] Updated code generator to resolve Issue #1028 ([#1037](https://github.com/real-logic/simple-binary-encoding/pull/1037))
-* [Rust] codegen of primitive enums now implement 'From' instead of 'Into'  ([#1029](https://github.com/real-logic/simple-binary-encoding/pull/1029))
-* [Rust] generate message schema level info in lib.rs ([#1019](https://github.com/real-logic/simple-binary-encoding/pull/1019))
-* [Rust] Enhance enum supporting fromstr and display and into ([#1020](https://github.com/real-logic/simple-binary-encoding/pull/1020))
+* [C++] Integrate std::span support for flyweight API ([#1038](https://github.com/real-logic/simple-binary-encoding/pull/1038), [#1027](https://github.com/real-logic/simple-binary-encoding/pull/1027)).
+* [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled ([#1036](https://github.com/real-logic/simple-binary-encoding/pull/1036)).
+* [C++] Fix field precedence check issue [#1031](https://github.com/real-logic/simple-binary-encoding/issues/1031) ([#1033](https://github.com/real-logic/simple-binary-encoding/pull/1033)).
+* [C++] use constexpr to define precedence checks lookup tables.
+* [C++] respect the package override option for C++ codecs and DTOs.
+* [C#] respect the package override option for C# codecs and DTOs.
+* [Rust] Updated code generator to resolve Issue [#1028](https://github.com/real-logic/simple-binary-encoding/issues/1028) ([#1037](https://github.com/real-logic/simple-binary-encoding/pull/1037)).
+* [Rust] codegen of primitive enums now implement 'From' instead of 'Into'  ([#1029](https://github.com/real-logic/simple-binary-encoding/pull/1029)).
+* [Rust] generate message schema level info in lib.rs ([#1019](https://github.com/real-logic/simple-binary-encoding/pull/1019)).
+* [Rust] Enhance enum supporting fromstr and display and into ([#1020](https://github.com/real-logic/simple-binary-encoding/pull/1020)).
 * [Go] Fix warning about used args in GolangFlyweightGenerator.
 * [Java] Update Checkstyle rules and apply them.
 * [Java] Prevent collision when field name is 'value'.
@@ -89,7 +89,7 @@
 
 # 1.30.0 (6 Dec 2023)
 * [Java, C++, C#] Add support to [check the safe usage of flyweights (w.r.t. field access order)](./Safe-Flyweight-Usage). [PR #948](https://github.com/real-logic/simple-binary-encoding/pull/948).
-* [C#] Fix invalid code generated when using some length types for var data (https://github.com/real-logic/simple-binary-encoding/issues/955)
+* [C#] Fix invalid code generated when using some length types for var data [#955](https://github.com/real-logic/simple-binary-encoding/issues/955)
 * [Java] Support valueRef with camelCase enum type identifiers (https://github.com/real-logic/simple-binary-encoding/pull/963)
 * [Rust] update how "use declarations" are generated, now deriving Defaults for enums (https://github.com/real-logic/simple-binary-encoding/pull/952)
 * [C++] Rely on NAN from limits rather than pulling in cmath (https://github.com/real-logic/simple-binary-encoding/issues/956)
