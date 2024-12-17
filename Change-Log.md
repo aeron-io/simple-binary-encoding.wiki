@@ -1,6 +1,6 @@
 # 1.34.0 (2024-12-17)
 ### Breaking changes
-* [Java] Upgrade to Agrona 2.0.0.
+* [Java] Upgrade to Agrona [2.0.0](https://github.com/real-logic/agrona/releases/tag/2.0.0).
 
   _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes._
 
