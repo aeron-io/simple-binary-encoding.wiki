@@ -1,3 +1,6 @@
+# 1.34.0 (2024-12-17)
+TBD
+
 # 1.33.2 (2024-11-08)
 * [Rust] Help decoding multiple messages using rust by resolving #987
 * [Go] SBE implementation in Go using flyweights
