@@ -2,7 +2,11 @@
 ### Breaking changes
 * [Java] Upgrade to Agrona [2.0.0](https://github.com/real-logic/agrona/releases/tag/2.0.0).
 
-  _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes._
+   _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes.
+For example:_
+  ```shell
+  $ java --add-opens java.base/jdk.internal.misc=ALL-UNNAMED -Dsbe.generate.ir=true -Dsbe.target.language=Cpp -Dsbe.target.namespace=sbe -Dsbe.output.dir=include/gen -Dsbe.errorLog=yes -jar sbe-all/build/libs/sbe-all-${SBE_TOOL_VERSION}.jar my-sbe-messages.xml
+  ```
 
 ### Changelog
 * [C++] Integrate std::span support for flyweight API ([#1038](https://github.com/real-logic/simple-binary-encoding/pull/1038), [#1027](https://github.com/real-logic/simple-binary-encoding/pull/1027)).
