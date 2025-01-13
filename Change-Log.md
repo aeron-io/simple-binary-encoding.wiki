@@ -1,3 +1,11 @@
+# 1.34.1 (2025-01-13)
+[C++] check for not wrapped state in decodeLength() when precedence checks are enabled (#1046)
+[C++] use m_actingBlockLength in decodeLength() (#1045)
+[Rust] encoding primitive arrays now supports slice instead of array (issue #1021) (#1040)
+[Doc] Add `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` to the example execution.
+[Java] Upgrade to Json 20250107.
+[Java] Upgrade to Mockito 5.15.2.
+
 # 1.34.0 (2024-12-17)
 ### Breaking changes
 * [Java] Upgrade to Agrona [2.0.0](https://github.com/real-logic/agrona/releases/tag/2.0.0).
