@@ -7,7 +7,7 @@
 [Java] Upgrade to Mockito 5.15.2.
 
 # 1.34.0 (2024-12-17)
-### Breaking changes
+## Breaking changes
 * [Java] Upgrade to Agrona [2.0.0](https://github.com/real-logic/agrona/releases/tag/2.0.0).
 
    _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes.
@@ -16,7 +16,7 @@ For example:_
   $ java --add-opens java.base/jdk.internal.misc=ALL-UNNAMED -Dsbe.generate.ir=true -Dsbe.target.language=Cpp -Dsbe.target.namespace=sbe -Dsbe.output.dir=include/gen -Dsbe.errorLog=yes -jar sbe-all/build/libs/sbe-all-${SBE_TOOL_VERSION}.jar my-sbe-messages.xml
   ```
 
-### Changelog
+## Changelog
 * [C++] Integrate std::span support for flyweight API ([#1038](https://github.com/real-logic/simple-binary-encoding/pull/1038), [#1027](https://github.com/real-logic/simple-binary-encoding/pull/1027)).
 * [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled ([#1036](https://github.com/real-logic/simple-binary-encoding/pull/1036)).
 * [C++] Fix field precedence check issue [#1031](https://github.com/real-logic/simple-binary-encoding/issues/1031) ([#1033](https://github.com/real-logic/simple-binary-encoding/pull/1033)).
@@ -53,10 +53,10 @@ For example:_
 * [Java] Upgrade to Checkstyle 10.18.1.
 
 # 1.33.0 (2024-08-24)
-### Breaking changes
+## Breaking changes
 * **JDK 17 is required for compiling and running!**
 
-### Changelog
+## Changelog
 * [CI] Execute tests using `ubuntu-24.04` and `macos-latest`.
 * [Java] Upgrade to Agrona 1.23.0.
 * [Java] Upgrade to Gradle 8.10.
