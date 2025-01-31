@@ -1,5 +1,5 @@
 After running the [SbeTool](Sbe-Tool-Guide) a number of Golang source files will be created. These files represent the types and messages
-declared in the schema. For a quick start to SBE look at [this example schema](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml) schema and its usage [here](https://github.com/real-logic/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples).
+declared in the schema. For a quick start to SBE look at [this example schema](https://github.com/aeron-io/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml) schema and its usage [here](https://github.com/aeron-io/simple-binary-encoding/tree/master/sbe-samples/src/main/java/uk/co/real_logic/sbe/examples).
 
 Messages are designed to be read in the sequential order as defined in the schema. This ensures a [stream access](Design-Principles) pattern for performance. If groups, or variable data, are not processed in order then the data may become corrupt. Conceptually a message is encoded as a series of blocks. The blocks are the root fields, followed by each iteration of repeating groups, and finally followed by one or more variable data fields.
 
@@ -76,7 +76,7 @@ Here we use a ```bytes.Buffer``` type to hold our marshalled data but
 this can be any ```io.Writer``` such as a socket, pipe etc and can
 optionally add a bufio wrapper to coalesce write operations etc. You
 can see examples of this
-[here](https://github.com/real-logic/simple-binary-encoding/blob/master/gocode/src/example-schema/CarExample.go)
+[here](https://github.com/aeron-io/simple-binary-encoding/blob/master/gocode/src/example-schema/CarExample.go)
 
 The two ```Encode()``` methods here have slightly different signatures
 with the car's ```Encode()``` method having an additional boolean

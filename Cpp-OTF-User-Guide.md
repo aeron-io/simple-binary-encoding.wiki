@@ -1,4 +1,4 @@
-Some applications, such as network sniffers, need to process messages dynamically and thus have to use the [Intermediate Representation](Intermediate-Representation) to decode the messages on-the-fly (OTF). An example of using the OTF API can be found [here](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/cpp/OtfExample.cpp).
+Some applications, such as network sniffers, need to process messages dynamically and thus have to use the [Intermediate Representation](Intermediate-Representation) to decode the messages on-the-fly (OTF). An example of using the OTF API can be found [here](https://github.com/aeron-io/simple-binary-encoding/blob/master/sbe-samples/src/main/cpp/OtfExample.cpp).
 
 The C++ OTF decoder follows the [design principles](Design-Principles) of the generated codec stubs, and it is thread safe to be reused concurrently across multiple threads for memory efficiency.
 
@@ -52,11 +52,11 @@ Once you have decoded the header you can lookup the IR for the appropriate messa
         OtfMessageDecoder::decode(messageBuffer, length, actingVersion, blockLength, messageTokens, tokenListener);
 ```
 
-The eagle eyed will have noticed the [TokenListener](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-tool/src/main/cpp/otf/OtfMessageDecoder.h). If you are wondering what this is then wonder no longer and read on.
+The eagle eyed will have noticed the [TokenListener](https://github.com/aeron-io/simple-binary-encoding/blob/master/sbe-tool/src/main/cpp/otf/OtfMessageDecoder.h). If you are wondering what this is then wonder no longer and read on.
 
 ## Decoding Messages
 
-As messages are decoded a number of callback events will be generated as the structural elements of the message are encountered. The callbacks are received by the [TokenListener](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-tool/src/main/cpp/otf/OtfMessageDecoder.h) parameter of the decode function. If you only want to receive some of the callbacks then inherit from [BasicTokenListener](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-tool/src/main/cpp/otf/OtfMessageDecoder.h).
+As messages are decoded a number of callback events will be generated as the structural elements of the message are encountered. The callbacks are received by the [TokenListener](https://github.com/aeron-io/simple-binary-encoding/blob/master/sbe-tool/src/main/cpp/otf/OtfMessageDecoder.h) parameter of the decode function. If you only want to receive some of the callbacks then inherit from [BasicTokenListener](https://github.com/aeron-io/simple-binary-encoding/blob/master/sbe-tool/src/main/cpp/otf/OtfMessageDecoder.h).
 
 ### Decoding Primitive Fields
 

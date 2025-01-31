@@ -8,7 +8,7 @@ The initial version of the C# generator was produced by Adaptive's Olivier Deheu
 * Look in `packages/sbe-tool*/example` for an example project
 * Use `packages/sbe-tool*/bin/sbe-tool.sh` to generate CSharp from your schema
 
-After running the [SbeTool](Sbe-Tool-Guide) a number of C# source files will be created. These files represent the types and messages declared in the schema. For a quick start to SBE look at [this](https://github.com/real-logic/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml) schema and its usage [here](https://github.com/real-logic/simple-binary-encoding/tree/master/csharp/sbe-samples-car). This example is used throughout this document.
+After running the [SbeTool](Sbe-Tool-Guide) a number of C# source files will be created. These files represent the types and messages declared in the schema. For a quick start to SBE look at [this](https://github.com/aeron-io/simple-binary-encoding/blob/master/sbe-samples/src/main/resources/example-schema.xml) schema and its usage [here](https://github.com/aeron-io/simple-binary-encoding/tree/master/csharp/sbe-samples-car). This example is used throughout this document.
 
 **Note:** It is important to encode and decode elements in the schema order, otherwise undefined behaviour can occur. This is especially important to repeating groups and variable length data fields as they modify internal state for the position within the message.
 
@@ -42,7 +42,7 @@ The message header contains the fields that allows the decoder to identify what 
 
 **Note**: A new message header type can be defined with different sizes of integers for the template and version according to needs.
 
-The CSharp implementation uses the [DirectBuffer](https://github.com/real-logic/simple-binary-encoding/blob/master/csharp/sbe-dll/DirectBuffer.cs) implementation to hold the bytes used for encoding and decoding messages. It provides a fast efficient and garbage collection free mechanism for manipulating the underlying byte arrays,
+The CSharp implementation uses the [DirectBuffer](https://github.com/aeron-io/simple-binary-encoding/blob/master/csharp/sbe-dll/DirectBuffer.cs) implementation to hold the bytes used for encoding and decoding messages. It provides a fast efficient and garbage collection free mechanism for manipulating the underlying byte arrays,
 
 ``` csharp
 // This byte array is used for encoding and decoding,
