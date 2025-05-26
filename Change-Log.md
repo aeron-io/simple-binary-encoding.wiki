@@ -1,4 +1,4 @@
-# 1.34.1 (2025-01-13)
+## 1.34.1 (2025-01-13)
 * [C++] check for not wrapped state in decodeLength() when precedence checks are enabled (#1046)
 * [C++] use m_actingBlockLength in decodeLength() (#1045)
 * [Rust] encoding primitive arrays now supports slice instead of array (issue #1021) (#1040)
@@ -6,8 +6,8 @@
 * [Java] Upgrade to Json 20250107.
 * [Java] Upgrade to Mockito 5.15.2.
 
-# 1.34.0 (2024-12-17)
-## Breaking changes
+## 1.34.0 (2024-12-17)
+### Breaking changes
 *  [Java] Agrona upgrade contains breaking changes. See [Agrona 2.0.0 release notes](https://github.com/aeron-io/agrona/releases/tag/2.0.0).
 
    _**Note:** `--add-opens java.base/jdk.internal.misc=ALL-UNNAMED` JVM option must be specified in order to generate codecs or use the generated Java classes.
@@ -16,7 +16,7 @@ For example:_
   $ java --add-opens java.base/jdk.internal.misc=ALL-UNNAMED -Dsbe.generate.ir=true -Dsbe.target.language=Cpp -Dsbe.target.namespace=sbe -Dsbe.output.dir=include/gen -Dsbe.errorLog=yes -jar sbe-all/build/libs/sbe-all-${SBE_TOOL_VERSION}.jar my-sbe-messages.xml
   ```
 
-## Changelog
+### Changelog
 * [C++] Integrate std::span support for flyweight API ([#1038](https://github.com/aeron-io/simple-binary-encoding/pull/1038), [#1027](https://github.com/aeron-io/simple-binary-encoding/pull/1027)).
 * [C++] hide the m_codecStatePtr behind ifdefs to avoid overhead when precedence checking is disabled ([#1036](https://github.com/aeron-io/simple-binary-encoding/pull/1036)).
 * [C++] Fix field precedence check issue [#1031](https://github.com/aeron-io/simple-binary-encoding/issues/1031) ([#1033](https://github.com/aeron-io/simple-binary-encoding/pull/1033)).
@@ -36,13 +36,13 @@ For example:_
 * [Java] Upgrade to JUnit 5.11.4.
 * [Java] Upgrade to jqwik 1.9.2.
 
-# 1.33.2 (2024-11-08)
+## 1.33.2 (2024-11-08)
 * [Rust] Help decoding multiple messages using rust by resolving [#987](https://github.com/aeron-io/simple-binary-encoding/issues/987).
 * [Go] SBE implementation in Go using flyweights.
 * [Java] DTOs respect the optional package field in the schema definition.
 * [Java] Fix bug in DTO `decodeFrom` signature.
 
-# 1.33.1 (2024-09-23)
+## 1.33.1 (2024-09-23)
 * [Java] Fix #1012 DTO char array setter visibility.
 * [Rust] Indicate the anonymous lifetime in set's Display impl ([#1014](https://github.com/aeron-io/simple-binary-encoding/pull/1014)).
 * [Java] Style consistency and add JavadocVariable Checkstyle test.
@@ -52,35 +52,35 @@ For example:_
 * [Java] Upgrade to Shadow 8.3.2.
 * [Java] Upgrade to Checkstyle 10.18.1.
 
-# 1.33.0 (2024-08-24)
-## Breaking changes
+## 1.33.0 (2024-08-24)
+### Breaking changes
 * **JDK 17 is required for compiling and running!**
 
-## Changelog
+### Changelog
 * [CI] Execute tests using `ubuntu-24.04` and `macos-latest`.
 * [Java] Upgrade to Agrona 1.23.0.
 * [Java] Upgrade to Gradle 8.10.
 * [Java] Upgrade to Shadow 8.3.0.
 * [Java] Upgrade to Mockito 5.12.0.
 
-# 1.32.2 (2024-08-23)
+## 1.32.2 (2024-08-23)
 * [Rust] Generate imports in alphabetical order. #997
 * [Rust] Make Rust crate version configurable. #996
 * [C] fix compilation error in C string view functions. #1010
 * [Java] Upgrade to JUnit 5.11.0.
 
-# 1.32.1 (2024-08-05)
+## 1.32.1 (2024-08-05)
 * [Java] Upgrade to Agrona 1.22.0.
 * [Java] Upgrade to Hamcrest 3.0.
 
-# 1.32.0 (2024-08-02)
+## 1.32.0 (2024-08-02)
 * [C#,C++,Java] Generate DTOs for non-perf-sensitive usecases. #957
 * [C++, C#] Only generate range validation code when specifying a range smaller than the associate type.
 * [C#] Fix ToString() to avoid state changes on message. #992
 * [C] Add a #define for each template id. #1006
 * [Java, C#, C++] Check enum value for language specific keywords and apply `sbe.keyword.append.token` when appropriate. #1009 #1008
 
-# 1.31.0 (3 Apr 2024)
+## 1.31.0 (3 Apr 2024)
 * [Java] Remove unused initialOffset member from generated codecs.
 * [Java] Check for being in a composite when generating array access methods based on version.
 * [Java] Captured types in IR should be for the minimum version used in a schema. (https://github.com/aeron-io/simple-binary-encoding/pull/967).
@@ -100,7 +100,7 @@ For example:_
 * [Java] Upgrade to JUnit 5.10.2.
 * [Java] Upgrade to Versions 0.51.0.
 
-# 1.30.0 (6 Dec 2023)
+## 1.30.0 (6 Dec 2023)
 * [Java, C++, C#] Add support to [check the safe usage of flyweights (w.r.t. field access order)](./Safe-Flyweight-Usage). [PR #948](https://github.com/aeron-io/simple-binary-encoding/pull/948).
 * [C#] Fix invalid code generated when using some length types for var data [#955](https://github.com/aeron-io/simple-binary-encoding/issues/955)
 * [Java] Support valueRef with camelCase enum type identifiers (https://github.com/aeron-io/simple-binary-encoding/pull/963)
@@ -114,7 +114,7 @@ For example:_
 * Upgrade to JUnit 5.10.1
 * Upgrade Versions to 0.50.0
 
-# 1.29.0 (21 Jul 2023)
+## 1.29.0 (21 Jul 2023)
 * [Rust] Add derive Copy Clone traits for decoders (PR #940).
 * [Rust] Fix clippy lint (PR #941).
 * [Rust] Fix array syntax error (PR #946).
@@ -123,7 +123,7 @@ For example:_
 * Upgrade to Agrona 1.19.0.
 * Upgrade to versions 0.47.0.
 
-# 1.28.3 (8 Jun 2023)
+## 1.28.3 (8 Jun 2023)
 * CppGenerator: operator<< take messages as const-ref (PR #939)
 * JDK 21-ea warning fixes.
 * Upgrade to Agrona 1.18.2.
@@ -132,13 +132,13 @@ For example:_
 * Upgrade to Shadow 8.1.1.
 * Upgrade to Gradle 8.1.1.
 
-# 1.28.2 (17 Apr 2023)
+## 1.28.2 (17 Apr 2023)
 * Upgrade to Agrona 1.18.1.
 
-# 1.28.1 (29 Mar 2023)
+## 1.28.1 (29 Mar 2023)
 * Fix SBE_SEMANTIC_VERSION field generation for C++.
 
-# 1.28.0 (29 Mar 2023)
+## 1.28.0 (29 Mar 2023)
 * Added semantic version as a static public member. PR #931.
 * [Rust] Nested composite name should not be based on field name. PR #922.
 * [C/C++] Prevent clashing defines in C/C++ codecs when multiple generated schemas are used. Issue #884.
@@ -158,7 +158,7 @@ For example:_
 * Upgrade to versions plugin 0.45.0.
 * Upgrade to Gradle 7.6.
 
-# 1.27.0 (11 Oct 2022)
+## 1.27.0 (11 Oct 2022)
 * [Java] Add preview support for package override on types from SBE 2.0. [PR #904](https://github.com/aeron-io/simple-binary-encoding/pull/904), [PR #915](https://github.com/aeron-io/simple-binary-encoding/pull/915).
 * Add support for transforming a schema to generate code for older versions when checking compatibility.
 * [Java] Support binary var data in `JsonPrinter`. [PR #914](https://github.com/aeron-io/simple-binary-encoding/pull/914).
@@ -171,7 +171,7 @@ For example:_
 * Upgrade to Gradle 7.5.1.
 * Upgrade to Agrona 1.17.1.
 
-# 1.26.0 (11 Jul 2022)
+## 1.26.0 (11 Jul 2022)
 * [Java] Provide raw access to type for bitset. [Issue #893](https://github.com/aeron-io/simple-binary-encoding/issues/893).
 * [C++] Generate `skip` function with loop rather than lambda to avoid compilation errors on some compilers. [Issue #903](https://github.com/aeron-io/simple-binary-encoding/issues/903).
 * Check `sinceVersion` is valid on elements against schema version. [Issue #902](https://github.com/aeron-io/simple-binary-encoding/issues/902).
@@ -181,13 +181,13 @@ For example:_
 * Upgrade to Mockito 4.6.1.
 * Upgrade to Agrona 1.16.0.
 
-# 1.25.3 (14 Apr 2022)
+## 1.25.3 (14 Apr 2022)
 * Set correct version range for Agrona dependency check.
 * Upgrade to Gradle 7.4.2.
 * Upgrade to JMH 1.35.
 * Upgrade to Agrona 1.15.1.
 
-# 1.25.2 (18 Mar 2022)
+## 1.25.2 (18 Mar 2022)
 * [Java] Calling `toString()` on decoder should not disturb repeating group. [PR #892](https://github.com/aeron-io/simple-binary-encoding/pull/892).
 * [All] Generate `NULL_VALUE` for enums based on correct type. [Issue #889](https://github.com/aeron-io/simple-binary-encoding/issues/889).
 * [C++] Check for version before outputting to stream for composites and bitsets. [PR #888](https://github.com/aeron-io/simple-binary-encoding/pull/888).
@@ -205,11 +205,11 @@ For example:_
 * Upgrade to Gradle 7.4.1.
 * Upgrade to Agrona 1.15.0.
 
-# 1.25.1 (24 Nov 2021)
+## 1.25.1 (24 Nov 2021)
 * Upgrade to Mockito 4.1.0.
 * Upgrade to Agrona 1.14.0.
 
-# 1.25.0 (17 Nov 2021)
+## 1.25.0 (17 Nov 2021)
 * [C#] Add support for wrapping `ArraySegment` in `DirectBuffer`. [PR #878](https://github.com/aeron-io/simple-binary-encoding/pull/878).
 * [Java] Add `@Deprecated` annotation to message codecs that have been marked as deprecated in SBE schema. [PR #876](https://github.com/aeron-io/simple-binary-encoding/pull/876).
 * [C++] Only generate necessary macros and includes for enum types.
@@ -223,7 +223,7 @@ For example:_
 * Upgrade to Gradle 7.2.
 * Upgrade to Agrona 1.13.0.
 
-# 1.24.0 (06 Aug 2021)
+## 1.24.0 (06 Aug 2021)
 * [Java] Improve efficiency of encoding `CharSequence` when ASCII character encoding is used.
 * [Java] Check that IR codecs are regenerated on codec change.
 * [Java/C++/C] Add `sbeRewind` to decoders so they can rewind to the beginning of a message and begin decoding again.
@@ -233,7 +233,7 @@ For example:_
 * Upgrade to Gradle 7.1.1.
 * Upgrade to Agrona 1.12.0.
 
-# 1.23.0 (13 Jun 2021)
+## 1.23.0 (13 Jun 2021)
 * [C#] Add `ToString()` method to generated codecs. [PR #853](https://github.com/aeron-io/simple-binary-encoding/pull/853).
 * [C#] Add more string read and write methods to codecs. [PR #845](https://github.com/aeron-io/simple-binary-encoding/pull/845).
 * [Go] Fix tokens passed when generating composites. [PR #850](https://github.com/aeron-io/simple-binary-encoding/pull/850).
@@ -247,7 +247,7 @@ For example:_
 * Upgrade to Gradle 7.0.2.
 * Upgrade to Agrona 1.11.0.
 
-# 1.22.0 (16 Apr 2021)
+## 1.22.0 (16 Apr 2021)
 * [C#] Convert benchmarks to use DotNetBenchmark. [PR #841](https://github.com/aeron-io/agrona/pull/841).
 * [C#] Help compiler to inline `DirectBuffer.CheckLimit` for better performance. [PR #840](https://github.com/aeron-io/simple-binary-encoding/pull/840).
 * Add Java 17-ea to the build matrix.
@@ -264,7 +264,7 @@ For example:_
 * Upgrade to Gradle 6.8.3.
 * Upgrade to Agrona 1.10.0.
 
-# 1.21.0 (15 Jan 2021)
+## 1.21.0 (15 Jan 2021)
 * [Java] Generate metadata methods to groups for min and max count values. [PR #834](https://github.com/aeron-io/simple-binary-encoding/pull/834).
 * [Java] Declare generated classes as final to allow for better optimisation and increased performance.
 * [C++] Null terminate constant char arrays to avoid warnings. [Issue #832](https://github.com/aeron-io/simple-binary-encoding/issues/832).
@@ -273,7 +273,7 @@ For example:_
 * Upgrade to Checkstyle 8.39.
 * Upgrade to Mockito 3.7.0.
 
-# 1.20.4 (22 Dec 2020)
+## 1.20.4 (22 Dec 2020)
 * Add parsing of CME iLink order protocol to tests.
 * [C++] Generate literal marked up for correct type when shifting for bitsets using `uint64`. [PR #829](https://github.com/aeron-io/simple-binary-encoding/pull/829).
 * [Java] Generate `@return` in javadoc for bitset values. [Issue #828](https://github.com/aeron-io/simple-binary-encoding/issues/828).
@@ -291,7 +291,7 @@ For example:_
 * Upgrade to Gradle 6.7.1.
 * Upgrade to Agrona 1.9.0.
 
-# 1.20.3 (13 Oct 2020)
+## 1.20.3 (13 Oct 2020)
 * Fix generation of `GroupOrder` annotations on Java codecs.
 * Java codecs have a new method `MessageDecoderFlyweight.appendTo(StringBuilder)` for the interface. [PR #220](https://github.com/aeron-io/agrona/pull/220).
 * Reduce scope of some fields in Java codecs which were protected and should have been package or private.
@@ -302,7 +302,7 @@ For example:_
 * Upgrade to Mockito 3.5.13.
 * Upgrade to Agrona 1.8.0.
 
-# 1.20.2 (18 Sep 2020)
+## 1.20.2 (18 Sep 2020)
 * Indicate files are auto-generated for C# so they can be ignored by VS. [PR #814](https://github.com/aeron-io/simple-binary-encoding/pull/814).
 * Fix CMake install on MacOS.
 * Support CMake 3.6.1 as a minimum version.
@@ -310,7 +310,7 @@ For example:_
 * Upgrade to JUnit 5.7.0.
 * Upgrade to Agrona 1.7.2.
 
-# 1.20.1 (12 Sep 2020)
+## 1.20.1 (12 Sep 2020)
 * Validate enum values are in the range for type considering min and max value, excluding null value.
 * Upgrade to Versions 0.31.0.
 * Upgrade to Checkstyle 8.36.
@@ -318,7 +318,7 @@ For example:_
 * Upgrade to JMH 1.25.2.
 * Upgrade to Agrona 1.7.1.
 
-# 1.20.0 (29 Aug 2020)
+## 1.20.0 (29 Aug 2020)
 * Improve validation and error messages when parsing invalid SBE schemas.
 * Generate SBE header constants in C++ codecs so they can be used more easily in switch statements.
 * Generate C++ style casts rather than C style casts in C++ codecs.
@@ -333,7 +333,7 @@ For example:_
 * Upgrade to Version 0.29.0.
 * Upgrade to Agrona 1.7.0.
 
-# 1.19.0 (14 Jul 2020)
+## 1.19.0 (14 Jul 2020)
 * Improve edge case generation for `JsonPrinter` when groups have num in group of zero. [Issue #800](https://github.com/aeron-io/simple-binary-encoding/issues/800).
 * Improve edge case generation for `JsonPrinter` when messages are empty. [Issue #799](https://github.com/aeron-io/simple-binary-encoding/issues/799).
 * Fix case of generated variables in C++ `computeLength` method which could cause compilation errors. [Issue #796](https://github.com/aeron-io/simple-binary-encoding/issues/796).
@@ -351,14 +351,14 @@ For example:_
 * Upgrade to Gradle 6.5.1.
 * Upgrade to Agrona 1.6.0.
 
-# 1.18.2 (27 May 2020)
+## 1.18.2 (27 May 2020)
 * Fix SbeMarshalling.go file generation based on template. [Issue #789](https://github.com/aeron-io/simple-binary-encoding/issues/789).
 * Fix numerous MSVC warnings about C and C++ codec generation and testing.
 
-# 1.18.1 (23 May 2020)
+## 1.18.1 (23 May 2020)
 * Fix case of importing buffers when var data is used in nested groups for Java codecs.
 
-# 1.18.0 (23 May 2020)
+## 1.18.0 (23 May 2020)
 * Only generate imports for Java codecs when required to address warnings.
 * Access fixed length arrays as Spans in C# codecs. [PR #780](https://github.com/aeron-io/simple-binary-encoding/pull/780).
 * Add `SbeSchemaId` and `SbeSchemaVersion` as constants in fixed flyweights for C# codecs.
@@ -373,7 +373,7 @@ For example:_
 * Upgrade to JUnit 5.6.2.
 * Upgrade to Gradle 6.4.1.
 
-# 1.17.0 (28 Mar 2020)
+## 1.17.0 (28 Mar 2020)
 * Remove redundant generated casts from Java codecs. [Issue #766](https://github.com/aeron-io/simple-binary-encoding/issues/766).
 * Add ability to compute the length of an encoded message before encoding for C++ codecs. [PR #761](https://github.com/aeron-io/simple-binary-encoding/pull/761).
 * Remove Rust support due to lack of community support.
@@ -382,11 +382,11 @@ For example:_
 * Upgrade to Gradle 6.3.
 * Upgrade to Agrona 1.4.1.
 
-# 1.16.3 (28 Feb 2020)
+## 1.16.3 (28 Feb 2020)
 * Re-generate Java IR codecs.
 * Make Java codec `toString()` methods version aware so the wrapped `actingVersion` and `actingBlockLength` are accounted for.
 
-# 1.16.2 (27 Feb 2020)
+## 1.16.2 (27 Feb 2020)
 * Variable data string improvements in C++ codecs. [PR #758](https://github.com/aeron-io/simple-binary-encoding/pull/758).
 * Short circuit `toString` and `appendTo` in Java codes when buffer is null to avoid debugging issues.
 * CLang Tidy fixes for C++ codecs. [PR #757](https://github.com/aeron-io/simple-binary-encoding/pull/757).
@@ -401,14 +401,14 @@ For example:_
 * Upgrade to Gradle 6.2.1.
 * Upgrade to JMH 1.23.
 
-# 1.16.1 (21 Jan 2020)
+## 1.16.1 (21 Jan 2020)
 * Simplify the generation of `MetaAttribute` lookup on fields in C++ codecs to reduce code size.
 * Allow setting a count for groups and then later setting it to the value of index. This allows for streaming operations when the count is not known but can be limited and then later set to index for what is encoded. Applied to Java, C++, and C# codecs. [PR #746](https://github.com/aeron-io/simple-binary-encoding/pull/746).
 * Fix generation of Java Decoder names when message names start with lowercase. [Issue #745](https://github.com/aeron-io/simple-binary-encoding/issues/745).
 * Upgrade to Agrona 1.3.0.
 * Upgrade to JUnit 5.6.0.
 
-# 1.16.0 (10 Jan 2020)
+## 1.16.0 (10 Jan 2020)
 * Generate simpler `MetaAttribute` lookup in Java Codecs which avoids the generation of a synthetic class.
 * Don't default timeunit and epoch for var data fields when parsing. This results in more compact IR.
 * Move CI build to GitHub Actions.
@@ -422,7 +422,7 @@ For example:_
 * Upgrade to Gradle 6.0.1.
 * Upgrade to gtest 1.10.0.
 
-# 1.15.0 (21 Nov 2019)
+## 1.15.0 (21 Nov 2019)
 * Add skip methods for var data fields in C++ and Java codecs.
 * Handle encoding of Nan, Infinity, and -Infinity for floating point values in Java `JsonPrinter`.
 * Fix handling of `sinceVersion` in IR, Java codecs, and C++ codecs so that the max value is taken from type in field.
@@ -433,13 +433,13 @@ For example:_
 * Upgrade to Shadow 5.2.0.
 * Upgrade to Agrona 1.1.0.
 
-# 1.14.1 (06 Nov 2019)
+## 1.14.1 (06 Nov 2019)
 * Regenerate the Java IR Codecs to benefit for less allocation when pretty printing.
 * Add null enum value lookup into the switch for Java codecs. [PR #732](https://github.com/aeron-io/simple-binary-encoding/pull/732).
 * Upgrade to JMH 1.22.
 * Upgrade to Agrona 1.0.11.
 
-# 1.14.0 (27 Oct 2019)
+## 1.14.0 (27 Oct 2019)
 * Provide consistent API for constant char arrays to be compatible with mutable char arrays.
 * Cast length type for memcpy to address warning. [PR #730](https://github.com/aeron-io/simple-binary-encoding/pull/730).
 * Reduce string copying to improve performance of C++ codec generators.
@@ -451,7 +451,7 @@ For example:_
 * Upgrade to Gradle 5.6.3.
 * Upgrade to Agrona 1.0.9.
 
-# 1.13.3 (08 Oct 2019)
+## 1.13.3 (08 Oct 2019)
 * Fix type conversion warnings in C++ codecs. [PR #725](https://github.com/aeron-io/simple-binary-encoding/pull/725).
 * Allow setting of raw value for bit sets in C++ codecs. [PR #724](https://github.com/aeron-io/simple-binary-encoding/pull/724).
 * Fix initialisation of C++ codecs samples for printing as JSON.
@@ -464,17 +464,17 @@ For example:_
 * Upgrade to Gradle 5.6.2.
 * Upgrade to Agrona 1.0.8.
 
-# 1.13.2 (16 Aug 2019)
+## 1.13.2 (16 Aug 2019)
 * Cope with optional composite values being pretty printed in Java codecs. [Issue #708](https://github.com/aeron-io/simple-binary-encoding/issues/708).
 
-# 1.13.1 (14 Aug 2019)
+## 1.13.1 (14 Aug 2019)
 * Reduce allocation and copying in Java codec generator to make stub generation more efficient.
 * Update C# README.
 * Generate package-info.java for codec Javadoc. [Issue #703](https://github.com/aeron-io/simple-binary-encoding/issues/703).
 * Upgrade to javadoc-links 3.8.4.
 * Upgrade to Agrona 1.0.7.
 
-# 1.13.0 (02 Aug 2019)
+## 1.13.0 (02 Aug 2019)
 * [C#] Add system property to allow squashing of namespace generation. [PR #702](https://github.com/aeron-io/simple-binary-encoding/pull/702).
 * [C++] Use [[nodiscard]] attribute where applicable. [PR #700](https://github.com/aeron-io/simple-binary-encoding/pull/700).
 * [C#] Use ThrowHelper and simplify bounds checks to improve inlining. [PR #695](https://github.com/aeron-io/simple-binary-encoding/pull/695).
@@ -485,7 +485,7 @@ For example:_
 * Upgrade to Mockito 2.30.0.
 * Upgrade to Gradle 5.5.1.
 
-# 1.12.8 (12 Jul 2019)
+## 1.12.8 (12 Jul 2019)
 * More efficient approach for truncating an existing file when generating IR.
 * Improve Javadoc for IR.
 * More efficient implementation for appending to an `Appendable` for var-data in Java codecs.
@@ -499,17 +499,17 @@ For example:_
 * Upgrade to Mockito 2.28.2.
 * Upgrade to Agrona 1.0.3.
 
-# 1.12.7 (26 May 2019)
+## 1.12.7 (26 May 2019)
 * Truncate existing serialised IR file when generating to avoid garbage at the end when new IR is shorter. [Issue #682](https://github.com/aeron-io/simple-binary-encoding/issues/682).
 
-# 1.12.6 (25 May 2019)
+## 1.12.6 (25 May 2019)
 * Remove the need for dimensions member in C codecs. [PR #681](https://github.com/aeron-io/simple-binary-encoding/pull/681).
 * Improve Rust codec generator. [PR #679](https://github.com/aeron-io/simple-binary-encoding/pull/679).
 * Upgrade to javadoc-links 3.6.4 to allow for offline builds.
 * Upgrade to hamcrest 2.1.
 * Upgrade to Agrona 1.0.1.
 
-# 1.12.5 (03 May 2019)
+## 1.12.5 (03 May 2019)
 * Fix warnings in generated Rust codecs. [PR #676](https://github.com/aeron-io/simple-binary-encoding/pull/676).
 * Generate null values for enums in Rust codecs. [PR #675](https://github.com/aeron-io/simple-binary-encoding/pull/675).
 * Reduce footprint of repeating group by replacing field with stack allocated object for dimensions in C++ codecs. [PR #674](https://github.com/aeron-io/simple-binary-encoding/pull/674).
@@ -527,7 +527,7 @@ For example:_
 * Upgrade to Gradle 5.4.1.
 * Upgrade to Agrona 1.0.0.
 
-# 1.12.4 (28 Mar 2019)
+## 1.12.4 (28 Mar 2019)
 * Reduce module warnings when using Java 11.
 * Fix incremental build due to annotation processor directory clash with generated code directory.
 * Various clean ups to C and C++ codecs.
@@ -540,7 +540,7 @@ For example:_
 * Upgrade to Mockito 2.25.1.
 * Upgrade to Gradle 5.3.1.
 
-# 1.12.3 (10 Mar 2019)
+## 1.12.3 (10 Mar 2019)
 * Include links when generating Javadoc.
 * Update examples so they use relative path for XInclude.
 * Set `systemId` for message schemas so that XInclude can have a relative path. [PR #649](https://github.com/aeron-io/simple-binary-encoding/pull/649).
@@ -554,13 +554,13 @@ For example:_
 * Upgrade to Shadow 5.0.0.
 * Upgrade to Agrona 0.9.34.
 
-# 1.12.2 (16 Feb 2019)
+## 1.12.2 (16 Feb 2019)
 * Add `wrapAndAppyHeader` method for ease of use for C++ codecs.
 * Generate `sbe.h` for C++ client to avoid namespace clash and dependencies. [Issue #626](https://github.com/aeron-io/simple-binary-encoding/issues/626).
 * Make C++ IR decode use params. [Issue #](https://github.com/aeron-io/simple-binary-encoding/issues/643).
 * Upgrade to Agrona 0.9.33.
 
-# 1.12.1 (05 Feb 2019)
+## 1.12.1 (05 Feb 2019)
 * Don't generate id methods for members of a composite. [Issue #641](https://github.com/aeron-io/simple-binary-encoding/issues/641).
 * Fix broken code generation that resulted from merging [PR #631](https://github.com/aeron-io/simple-binary-encoding/pull/631).
 * Add ability to get var data members as a `string_view` to remove copy with C++17. [Issue #550](https://github.com/aeron-io/simple-binary-encoding/issues/550).
@@ -569,7 +569,7 @@ For example:_
 * Upgrade to Mockito 2.24.0.
 * Upgrade to Agrona 0.9.32.
 
-# 1.12.0 (30 Jan 2019)
+## 1.12.0 (30 Jan 2019)
 * Fixes and improves to CMake build. [PR #632](https://github.com/aeron-io/simple-binary-encoding/pull/632).
 * Add support for getting and setting a `string_view` on char array fields when C++17. [PR #631](https://github.com/aeron-io/simple-binary-encoding/pull/631).
 * Simplify C++ generator and modernise for C++11. [PR #630](https://github.com/aeron-io/simple-binary-encoding/pull/630).
@@ -579,21 +579,21 @@ For example:_
 * Upgrade to Checkstyle 8.17.
 * Upgrade to Agrona 0.9.31.
 
-# 1.11.0 (21 Jan 2019)
+## 1.11.0 (21 Jan 2019)
 * Better handing of null passed for string encoding to Java codecs.
 * Provide a fluent API for encoding array elements in Java and C++ codecs.
 * Add support for XInclude so common definitions can be included into a schema and update samples to reflect usage. [Issue #624](https://github.com/aeron-io/simple-binary-encoding/issues/624).
 * Upgrade to Shadow 4.0.4.
 * Upgrade to Agrona 0.9.30.
 
-# 1.10.2 (06 Jan 2019)
+## 1.10.2 (06 Jan 2019)
 * Only generate lower bounds check in C++ codecs when necessary to add compile warning.
 * Improve C++ OTF code to be more strict and eliminate build warnings.
 * Improve build for optional build and include JAR dependency. [PR #623](https://github.com/aeron-io/simple-binary-encoding/pull/623).
 * Upgrade to Checkstyle 8.15.
 * Upgrade to Agrona 0.9.29.
 
-# 1.10.1 (16 Dec 2018)
+## 1.10.1 (16 Dec 2018)
 * Warnings clean up in code base.
 * Add OS X to Travis for native build.
 * Fix golang generated codec for metadata attributes. [Issue #620](https://github.com/aeron-io/simple-binary-encoding/issues/620).
@@ -602,7 +602,7 @@ For example:_
 * Upgrade to Gradle 4.10.3.
 * Upgrade to Agrona 0.9.28.
 
-# 1.10.0 (25 Nov 2018)
+## 1.10.0 (25 Nov 2018)
 * Add support for `Span` in C# codecs. [PR #589](https://github.com/aeron-io/simple-binary-encoding/pull/589).
 * Check when wrapping the same buffer in all types to avoid Java GC write barrier where possible.
 * Set `parentMessage` on construction of group codecs and remove need for dimensions composite to reduce footprint and improve performance.
@@ -615,7 +615,7 @@ For example:_
 * Upgrade to Shadow 4.0.3.
 * Upgrade to Agrona 0.9.27.
 
-# 1.9.0 (29 Oct 2018)
+## 1.9.0 (29 Oct 2018)
 * This is the first release that supports building and running on Java 11.
 * Add a `wrap<field-name>(DirectBuffer)` to Java codecs for more efficient consumption of strings.
 * Return `const char *` from `buffer()` method in C++ codecs. [Issue #601](https://github.com/aeron-io/simple-binary-encoding/issues/601).
@@ -630,47 +630,47 @@ For example:_
 * Upgrade to Mockito 0.23.0.
 * Upgrade to Agrona 0.9.26.
 
-# 1.8.9 (05 Oct 2018)
+## 1.8.9 (05 Oct 2018)
 * Fix string format warnings in Rust and Golang generators.
 * Add Travis build.
 * Upgrade to Shadow 4.0.0.
 * Upgrade to Gradle 4.10.1.
 * Upgrade to Agrona 0.9.25.
 
-# 1.8.8 (12 Sep 2018)
+## 1.8.8 (12 Sep 2018)
 * Fix initialisation of encoding type with length is zero for C++. [Issue #583](https://github.com/aeron-io/simple-binary-encoding/issues/583).
 * Fix formatting of property access methods for Java within composites. [Issue #582](https://github.com/aeron-io/simple-binary-encoding/issues/582).
 * Upgrade to Mockito 2.22.0.
 * Upgrade to Gradle 4.10.
 * Upgrade to Agrona 0.9.24.
 
-# 1.8.7 (18 Aug 2018)
+## 1.8.7 (18 Aug 2018)
 * Use find package to discover java executable when building C++ codecs tests.
 * Use pointers in golang codecs to improve efficiency. [PR #578](https://github.com/aeron-io/simple-binary-encoding/pull/578).
 * Upgrade to Checkstyle 8.12.
 * Upgrade to Mockito 2.21.0.
 * Upgrade to Agrona 0.9.23.
 
-# 1.8.6 (30 Jul 2018)
+## 1.8.6 (30 Jul 2018)
 * Provide the ability to query for an empty bit set in Java and C++ codecs for simplicity. [PR #575](https://github.com/aeron-io/simple-binary-encoding/pull/575).
 * Upgrade to Mockito 2.20.1.
 * Upgrade to Gradle 4.9.
 * Upgrade to Agrona 0.9.22.
 
-# 1.8.5 (19 Jul 2018)
+## 1.8.5 (19 Jul 2018)
 * Invalid Java generated for codec with an extension string field that is appendable. [PR #574](https://github.com/aeron-io/simple-binary-encoding/pull/574).
 
-# 1.8.4 (16 Jul 2018)
+## 1.8.4 (16 Jul 2018)
 * Upgrade to Mockito 2.19.1.
 * Upgrade to Agrona 0.9.21.
 
-# 1.8.3 (07 Jul 2018)
+## 1.8.3 (07 Jul 2018)
 * Regenerate IR Codecs to quote strings when printing.
 * Upgrade to Checkstyle 8.11.
 * Upgrade to Gradle 4.8.1.
 * Upgrade to Agrona 0.9.20.
 
-# 1.8.2 (03 Jul 2018)
+## 1.8.2 (03 Jul 2018)
 * Update to latest CME fix binary market template for testing.
 * Allow, with warning, `numInGroup` type to use `uint32` for repeating groups.
 * Add support to C# codecs for constant presence enums.
@@ -684,20 +684,20 @@ For example:_
 * Upgrade to Agrona 0.9.19.
 * Upgrade to GSON 2.8.5.
 
-# 1.8.1 (04 May 2018)
+## 1.8.1 (04 May 2018)
 * Upgrade to JMH 1.21.
 * Upgrade to Checkstyle 8.10.
 * Upgrade to Shadow 2.0.4.
 * Upgrade to Agrona 0.9.18.
 
-# 1.8.0 (29 Apr 2018)
+## 1.8.0 (29 Apr 2018)
 * Use `Constructor` to dynamically create new instances to avoid deprecated warning in Java 10.
 * Remove use of `javax.annotation.Generated` so that the generated codecs compile and and run on Java 10.
 * Rename `position` methods in C++ generated codecs to `sbePosition` to avoid clash with Aeron codecs for the archive and clustering. **Note:** this is a breaking change for those who have used these methods.
 * Upgrade to Gradle 4.7.
 * Upgrade to Agrona 0.9.17.
 
-# 1.7.10 (23 Apr 2018)
+## 1.7.10 (23 Apr 2018)
 * Return `NULL_VAL` for unknown `enum` value so it can be used in a Java switch. [PR #548](https://github.com/aeron-io/simple-binary-encoding/pull/548)
 * Improve C++ Unit tests. [PR #459](https://github.com/aeron-io/simple-binary-encoding/pull/549).
 * Use since version from field rather than type in Java codecs. [PR #548](https://github.com/aeron-io/simple-binary-encoding/pull/548).
@@ -711,18 +711,18 @@ For example:_
 * Upgrade to Checkstyle 8.9.
 * Upgrade to Agrona 0.9.16.
 
-# 1.7.9 (09 Mar 2018)
+## 1.7.9 (09 Mar 2018)
 * Remove redundant throws clause from Java `TargetCodeGenerator`.
 * Removed the using of namespace in generated C++ headers. Issue [#544](https://github.com/aeron-io/simple-binary-encoding/pull/544).
 * Fix generated C# code for version checking of fields. Issue [#543](https://github.com/aeron-io/simple-binary-encoding/issues/543).
 * Upgrade to Agrona 0.9.15.
 
-# 1.7.8 (23 Feb 2018)
+## 1.7.8 (23 Feb 2018)
 * Advance toString() operation on Java decoders when raw bytes for var data is encountered. Issue [#542](https://github.com/aeron-io/simple-binary-encoding/issues/542).
 * Add C++ classes for OTF and header include to the sources jar. Issue [#540](https://github.com/aeron-io/simple-binary-encoding/issues/540).
 * Upgrade to Agrona 0.9.14.
 
-# 1.7.7 (23 Feb 2018)
+## 1.7.7 (23 Feb 2018)
 * Regenerate IR codecs.
 * Provide `ByteOrder` as a constant available in the generated Java codecs.
 * Do not allocate when putting or getting an empty string in Java codecs.
@@ -734,7 +734,7 @@ For example:_
 * Upgrade to Mockito 2.15.0.
 * Upgrade to Agrona 0.9.13.
 
-# 1.7.6 (15 Dec 2017)
+## 1.7.6 (15 Dec 2017)
 * Fix build of golang code due to failing test. Issue [#532](https://github.com/aeron-io/simple-binary-encoding/issues/532).
 * Generate getters for constant properties in Java decoders. Issue [#531](https://github.com/aeron-io/simple-binary-encoding/issues/531).
 * Rework C++ OTF to support unaligned access.
@@ -746,7 +746,7 @@ For example:_
 * Upgrade to Gradle 4.4.
 * Upgrade to Agrona 0.9.12.
 
-# 1.7.5 (15 Nov 2017)
+## 1.7.5 (15 Nov 2017)
 * Support lookup of an enum value to be used as the value for a constant primitive type in a composite or message. Issue [#529](https://github.com/aeron-io/simple-binary-encoding/issues/529).
 * Take account of constant fields when computing block length. Issue [#528](https://github.com/aeron-io/simple-binary-encoding/issues/528).
 * Validate the type is correct in a `valueRef` attribute.
@@ -754,17 +754,17 @@ For example:_
 * Update to Checkstyle 8.4.
 * Update to Agrona 0.9.11.
 
-# 1.7.4 (01 Nov 2017)
+## 1.7.4 (01 Nov 2017)
 * Generate Javadocs for major types in codecs based on descriptions. Simple fields to come later.
 * Take the max of type and field version rather than just having the field take precedence.
 * Expose a `JsonPrinter` method that takes an `UnsafeBuffer` rather than a `ByteBuffer`.
 * Update to Mockito 2.11.0.
 
-# 1.7.3 (16 Oct 2017)
+## 1.7.3 (16 Oct 2017)
 * Fix the generated group name for arrays within groups for c++ codecs. [#521](https://github.com/aeron-io/simple-binary-encoding/pull/521).
 * Upgrade to Agrona 0.9.9.
 
-# 1.7.2 (11 Oct 2017)
+## 1.7.2 (11 Oct 2017)
 * Fix move constructors and assignment operators for c++ 11 code generation.
 * Add bit twiddling methods to codecs for bitsets. Issue [#489](https://github.com/aeron-io/simple-binary-encoding/issues/489).
 * Remove old SBE typedefs from C++ codecs.
@@ -777,7 +777,7 @@ For example:_
 * Upgrade to Mockito 2.10.0.
 * Upgrade to Agrona 0.9.8.
 
-# 1.7.1 (21 Aug 2017)
+## 1.7.1 (21 Aug 2017)
 * Add accessors for buffer length on C++ codecs. [Issue #479](https://github.com/aeron-io/simple-binary-encoding/issues/479).
 * Add the ability to lookup message tokens when decoding IR by template id for C++. [Issue #484](https://github.com/aeron-io/simple-binary-encoding/issues/484).
 * Don't dereference a null character encoding. [Issue #491](https://github.com/aeron-io/simple-binary-encoding/pull/491).
@@ -800,7 +800,7 @@ For example:_
 * Upgrade to Gradle 4.1.
 * Upgrade to Agrona 0.9.7.
 
-# 1.7.0 (14 Apr 2017)
+## 1.7.0 (14 Apr 2017)
 * Use compiler detections to guard pragmas to suppress excessive warnings in C++ #454
 * Reinstate C# support but consider it beta.
 * Fix min/max macro conflicts on Windows for C++.
@@ -811,19 +811,19 @@ For example:_
 * Upgrade to Agrona 0.9.6.
 * Upgrade to Checkstyle 7.7.
 
-# 1.6.2 (12 Apr 2017)
+## 1.6.2 (12 Apr 2017)
 * Upgrade to Agrona 0.9.5.
 * Upgrade to Gradle 3.5.
 * Upgrade to Mockito 2.7.22.
 
-# 1.6.1 (06 Apr 2017)
+## 1.6.1 (06 Apr 2017)
 * Share some test code with Golang.
 * Upgrade to Checkstyle 7.6.1.
 * Upgrade to Agrona 0.9.4.
 * Upgrade to Gradle 3.4.1.
 * Upgrade to Mockito 2.7.21.
 
-# 1.6.0 (22 Feb 2017)
+## 1.6.0 (22 Feb 2017)
 * Allow complex types to be included in the `messageHeader` for a schema.
 * Fixed bug [#435](https://github.com/aeron-io/simple-binary-encoding/issues/435) so that the name is correctly picked up for ref types in composites.
 * Add `referencedName` to the IR so that is can be used with ref types.
@@ -833,14 +833,14 @@ For example:_
 * Upgrade to Gradle 3.4.
 * Upgrade to Mockito 2.7.9.
 
-# 1.5.7 (08 Feb 2017)
+## 1.5.7 (08 Feb 2017)
 * Make name clash with language keywords a warning rather than error. Issue [#433](https://github.com/aeron-io/simple-binary-encoding/issues/433).
 * Capture byte order as a field in the IR for convenience.
 * Add missing accessor methods for C++ OTF `Token` and `Encoding`.
 * Golang additions in preparation for beta launch.
 * Upgrade to Checkstyle 7.5.1.
 
-# 1.5.6 (23 Jan 2017)
+## 1.5.6 (23 Jan 2017)
 * Fix bug with generating composites within composites.
 * Fix bug with message `sinceVersion` being over written by schema version id.
 * Add `deprecated` version information from the XML to the IR.
@@ -852,7 +852,7 @@ For example:_
 * Upgrade to Mockito 2.6.8.
 * Upgrade to Gradle 3.3.
 
-# 1.5.5 (20 Dec 2016)
+## 1.5.5 (20 Dec 2016)
 * Correct issues with message extension on types other than basic encoded types.
 * Removed unneeded fields from the Java codecs to reduce footprint.
 * Capture `sinceVersion` and `description` attributes for all types in the XML schema and store in the IR.
@@ -865,7 +865,7 @@ For example:_
 * Upgrade to Agrona 0.9.1.
 * Upgrade to Gradle 3.2.1.
 
-# 1.5.4 (17 Nov 2016)
+## 1.5.4 (17 Nov 2016)
 * Added optional support for decoding unknown extended enums.
 * Upgrade to JMH 1.16.
 * Upgrade to sevntu-checks 1.21.1.
@@ -873,13 +873,13 @@ For example:_
 * Upgrade to Agrona 0.9.0.
 * Upgrade to Gradle 3.2.
 
-# 1.5.3 (03 Nov 2016)
+## 1.5.3 (03 Nov 2016)
 * Add String convenience accessors to Java generated stubs for char array types.
 * Upgrade to Mockito 2.2.9.
 * Upgrade to Agrona 0.5.6.
 * Upgrade to Checkstyle 7.2.
 
-# 1.5.2 (15 Oct 2016)
+## 1.5.2 (15 Oct 2016)
 * Added checks for extension var data and repeating groups in OTF for Java and C++.
 * Added `sinceVerion` and `inActingVersion` to repeating groups for C++.
 * Added acting version guard to repeating groups and var data for extensions.
@@ -891,32 +891,32 @@ For example:_
 * Upgrade to JMH 1.15.
 * Upgrade to Gradle 3.1.
 
-# 1.5.1 (24 Aug 2016)
+## 1.5.1 (24 Aug 2016)
 * Target CMake 3.0.2 minimum.
 * Correctly encode int64 min value in C++.
 * Apply constexpr's where possible in C++.
 * Upgrade to Agrona 0.5.4.
 * Upgrade to Gradle 2.14.1.
 
-# 1.5.0 (22 Jul 2016)
+## 1.5.0 (22 Jul 2016)
 * Reference the 1.0 final SBE schema XSD.
 * Generate a `toString()` method for the Java codecs stubs to help with debugging.
 * Update to Agrona 0.5.3.
 * Update to Checkstyle 7.0.
 
-# 1.4.2-RC2 (29 Jun 2016)
+## 1.4.2-RC2 (29 Jun 2016)
 * Added `sbe.cpp.namespaces.collapse` system property so c++ nested namespaces are collapsed to a single namespace, separated by underscores, which defaults to false.
 * Move generated interfaces for flyweights to [Agrona](https://github.com/aeron-io/Agrona) and allow configuration via `sbe.java.generate.interfaces` system property which defaults to false.
 * Update to Agrona 0.5.2.
 * Update to Checkstyle 6.19.
 * Update to Gradle 2.14.
 
-# 1.4.1-RC4 (23 May 2016)
+## 1.4.1-RC4 (23 May 2016)
 * Update to Agrona 0.5.1.
 * Update to Checkstyle 6.18.
 * Update to Gradle 2.13.
 
-# 1.4.0-RC4 (22 Apr 2016)
+## 1.4.0-RC4 (22 Apr 2016)
 * Correct examples for illustration of how to do message extension.
 * Update On-The-Fly decoding to assign contextual names for types within composites.
 * Add feature support for the [RC4 Specification](https://github.com/FIXTradingCommunity/fix-simple-binary-encoding/tree/master/v1-0-RC4) which adds offsets and refs in composites, plus restricted ranges on repeating groups.
@@ -924,7 +924,7 @@ For example:_
 * Upgrade to Checkstyle 6.17.
 * Upgrade to JMH 1.12.
 
-# 1.3.5-RC3 (01 Apr 2016)
+## 1.3.5-RC3 (01 Apr 2016)
 * Performance improvements to C++ generated stub by using move constructors where possible.
 * Add a check for string length to avoid truncation in C++ generated stubs.
 * Validate that number of items as a repeat count is within range for groups in Java generated stubs.
@@ -933,14 +933,14 @@ For example:_
 * Support for UINT32 length var-data strings as fields. Previously allowed UINT8 and UINT16 length strings.
 * Fix bug with UINT32 type in Java not treating the most significant bit correctly.
 
-# 1.3.4-RC3 (24 Mar 2016)
+## 1.3.4-RC3 (24 Mar 2016)
 * Generate MessageEncoder and MessageDecoder interfaces to common message methods.
 * Fix up code for Agrona changes to org.agrona package structure.
 * Update to Checkstyle 6.16.1.
 * Update to Gradle 2.12.
 * Update to Agrona 0.4.13.
 
-# 1.3.3-RC3 (01 Mar 2016)
+## 1.3.3-RC3 (01 Mar 2016)
 * Validate length of encoded var data strings against length type of var data in schema.
 * Update var data length type in IR and examples to be uint16 to support larger strings.
 * Added the ability to append a token to property names that have keyword clashes.
@@ -949,21 +949,21 @@ For example:_
 * Update to Gradle 2.11.
 * Update to Agrona 0.4.11.
 
-# 1.3.2-RC3 (06 Feb 2016)
+## 1.3.2-RC3 (06 Feb 2016)
 * Warn that optional presence is not allowed on var data fields.
 * Bring C++ inline with Java features.
 * Update to Agrona 0.4.11.
 * Constant values for enums need to be in US-ASCII rather than default encoding.
 * Code quality changes to reduce number of Sonar warnings.
 
-# 1.3.1-RC3 (18 Jan 2016)
+## 1.3.1-RC3 (18 Jan 2016)
 * Add Checkstyle for indentation and fix violations.
 * Update to JMH 1.11.3
 * Check for keywords class on formatted property field.
 * Update to Agrona 0.4.10.
 * Fix publishing of sbe-all JAR to Maven Central.
 
-# 1.3-RC3 (06 Jan 2016)
+## 1.3-RC3 (06 Jan 2016)
 * Updated implementation to reflect the [RC3 Specification](https://github.com/FIXTradingCommunity/fix-simple-binary-encoding/tree/master/v1-0-RC3/doc). RC3 is more generally useful with support added for var data in repeating groups and composites that can contain other types than just primitive encodings.
 * Significant rewrite of Java and C++ OTF implementation to be more efficient with no back or re-scanning of the IR, plus they are now similar in usage and API.
 * Java generated stubs are no longer dependent on CodecUtil and one level less for better inlining by the optimiser.
