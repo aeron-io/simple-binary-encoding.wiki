@@ -1,3 +1,10 @@
+## [1.35.3] - 2025-06-06
+### Changed
+* **Java:** Publish release artifacts to Central Portal using OSSRH Staging API service.
+* **Java:** Bump `Agrona` to 2.2.2.
+* **Java:** Bump `Checkstyle` to 10.25.0.
+* **Java:** Bump `Gradle` to 8.14.2.
+
 ## [1.35.1] - 2025-06-02
 ### Changed
 * Bump `Agrona` to 2.2.1.
@@ -1010,6 +1017,7 @@
 * Generated code is marked with the @Generated annotation.
 * C++ updated to C++ 11.
 
+[1.35.3]: https://github.com/aeron-io/simple-binary-encoding/releases/tag/1.35.3
 [1.35.1]: https://github.com/aeron-io/simple-binary-encoding/releases/tag/1.35.1
 [1.35.0]: https://github.com/aeron-io/simple-binary-encoding/releases/tag/1.35.0
 [1.34.1]: https://github.com/aeron-io/simple-binary-encoding/releases/tag/1.34.1
