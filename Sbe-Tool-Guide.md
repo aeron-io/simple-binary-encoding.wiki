@@ -1,10 +1,13 @@
 The SBE tool is a command line utility that can be used to generate codecs and validate message declaration schemas. The tool is written in Java and can run as an executable JAR file, e.g:
 
-    $ java -jar sbe-all-${SBE_LIB_VERSION}.jar <message-declarations-file.xml>
+```
+$ java --add-opens java.base/jdk.internal.misc=ALL-UNNAMED -jar sbe-all-${SBE_LIB_VERSION}.jar <message-declarations-file.xml>
+```
 
 The tool will accept options using the system property option format as follows:
-
-    $ java [-Doption=value] -jar sbe-all-${SBE_TOOL_VERSION}.jar <message-declarations-file.xml>
+```
+$ java [-Doption=value] --add-opens java.base/jdk.internal.misc=ALL-UNNAMED -jar sbe-all-${SBE_TOOL_VERSION}.jar <message-declarations-file.xml>
+```
 
 The tool supports the following options:
  * `sbe.xinclude.aware`: Is XInclude supported for the schema. Defaults to `false`.
