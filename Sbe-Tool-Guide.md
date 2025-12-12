@@ -25,7 +25,7 @@ The tool supports the following options:
 
    This field can contain a list of ordered pairs in the form: `((<schema id> | '*') ':' <schema id>)(',' ((<schema id> | '*') ':' <schema id>))*`. E.g. `123:5,*:6` which means transform schema with id = 123 to version 5, all others to version 6.
 
-## Language specific configuration
+## Language specific configuration options
 ### Java
  * `sbe.java.generate.interfaces`: Generate implements clauses for Java common interfaces from [Agrona](https://github.com/aeron-io/agrona/tree/master/agrona/src/main/java/org/agrona/sbe). Defaults to `false`.
  * `sbe.java.encoding.buffer.type`: Buffer type to be used for the encoder stubs. This type needs to mutate the underlying buffer. Defaults to [MutableDirectBuffer](https://github.com/aeron-io/agrona/blob/master/agrona/src/main/java/org/agrona/MutableDirectBuffer.java).
