@@ -27,6 +27,7 @@ The tool supports the following options:
  * `sbe.csharp.generate.namespace.dir`: Should a directory be created for the namespace under the output directory? Defaults to `true`.
  * `sbe.generate.access.order.checks`: Generate code to check flyweight methods are accessed in a valid order? Defaults to `false`. This option is supported by the Java, C#, and C++ generators. Requires platform-specific configuration to enable the checks at runtime, e.g., setting a system property or constant symbol. Find out more in [Safe Flyweight Usage](./Safe-Flyweight-Usage).
  * `sbe.cpp.disable.implicit.copying`: Disable generation of copy constructors and copy assignment operators? Defaults to `false`. 
+ * `sbe.cpp.disable.raw.arrays`: Disable support for raw array encoder when [std::span](https://en.cppreference.com/w/cpp/container/span.html) is used. Defaults to `false`.
 
 The SBE tool can be used with Maven
 [see](https://github.com/aeron-io/simple-binary-encoding/wiki/Sbe-Tool-Maven)
