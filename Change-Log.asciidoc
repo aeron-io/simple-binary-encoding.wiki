@@ -1,3 +1,15 @@
+== 1.37.0 (2025-12-25)
+
+* **[C]** Implement `--sanitise-build` support.
+* **[C/C{plus}{plus}]** Add complete list of keywords + add `assert` as keyword so it is escaped correctly.
+* **[C]** Download and install `CMake` during the build.
+* **[Java]** Upgrade to https://github.com/aeron-io/agrona/releases/tag/2.4.0[Agrona 2.4.0].
+* **[Java]** Upgrade to `Checkstyle` 12.3.0.
+* **[Java]** Upgrade to `json` 20251224.
+* **[Java]** Upgrade to `Mockito` 5.21.0.
+* **[Java]** Upgrade to `Shadow` 9.3.0.
+* **[Java]** Upgrade to `Gradle` 9.2.1.
+
 == 1.36.2 (2025-11-08)
 
 * *[Java]* Upgrade to https://github.com/aeron-io/agrona/releases/tag/2.3.2[Agrona 2.3.2].
